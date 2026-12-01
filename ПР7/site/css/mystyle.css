@@ -1,0 +1,96 @@
+p {
+  color: green;
+  text-align: center;
+}
+
+.red-text {
+  color: red;
+}
+
+#pink-text {
+  color: pink;
+}
+
+a {
+  color: red;
+}
+
+ul.menu a {
+  color: pink;
+}
+
+ul.menu > li > a {
+  color: green;
+}
+
+ul.menu ul {
+  list-style-type: none;
+}
+
+ul.menu > li:last-child > ul {
+  list-style-type: square;
+}
+
+ul.menu > li:last-child > ul a {
+  text-decoration: none;
+}
+```[cite: 67, 68, 71, 72]
+
+#### 2. `LR7\site\html\task1.html`
+```html
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>ЛР №7 — Завдання 1</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="stylesheet" type="text/css" href="../css/mystyle.css">
+</head>
+<body>
+
+  <p class="red-text">Перший абзац тексту.</p>
+  <p id="pink-text">Другий абзац тексту.</p>
+  <p class="red-text">Третій абзац тексту.</p>
+
+  <p>
+    <a href="https://example.com">Посилання 1</a> |
+    <a href="task2.html">Завдання 2</a> |
+    <a href="task3.html">Завдання 3</a> |
+    <a href="resume.html">Резюме</a>
+  </p>
+
+  <ul class="menu">
+    <li>
+      <a href="#fruits">Фрукти</a>
+      <ul>
+        <li><a href="#ananas">Ананас</a></li>
+        <li><a href="#apelsyn">Апельсин</a></li>
+        <li><a href="#banan">Банан</a></li>
+        <li><a href="#yabluko">Яблуко</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#veg">Овочі</a>
+      <ul>
+        <li><a href="#kartoplia">Картопля</a></li>
+        <li><a href="#ogirok">Огірок</a></li>
+        <li><a href="#buriak">Буряк</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#berries">Ягоди</a>
+      <ul>
+        <li><a href="#polunytsia">Полуниця</a></li>
+        <li><a href="#malyna">Малина</a></li>
+        <li><a href="#smorodyna">Смородина</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <hr>
+  <p style="font-size: 0.9em; text-align: center;">
+    Автор: Khandus K | КН24, СТФК НУХТ | <time>01-12-2026</time>
+  </p>
+
+</body>
+</html>
